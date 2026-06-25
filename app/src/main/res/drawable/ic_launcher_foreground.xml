@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer framing mimicking a targeting box -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,40 L24,24 L40,24 M68,24 L84,24 L84,40 M84,68 L84,84 L68,84 M40,84 L24,84 L24,68"
+        android:strokeWidth="6"
+        android:strokeColor="#A200FF" />
+        
+    <!-- Glowing neon target circle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,26 A28,28 0 1,0 54,82 A28,28 0 1,0 54,26 Z"
+        android:strokeWidth="4"
+        android:strokeColor="#D8B4FF" />
+        
+    <!-- Crosshairs -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,16 L54,36 M54,72 L54,92 M16,54 L36,54 M72,54 L92,54"
+        android:strokeWidth="4"
+        android:strokeColor="#D8B4FF" />
+
+    <!-- Center Vortex / Swirl -->
+    <path
+        android:fillColor="#D100FF"
+        android:pathData="M54,46 C60,46 64,40 66,34 C64,40 58,42 54,42 C48,42 44,48 42,54 C44,48 50,46 54,46 Z" />
+    <path
+        android:fillColor="#D100FF"
+        android:pathData="M62,54 C62,60 68,64 74,66 C68,64 66,58 66,54 C66,48 60,44 54,42 C60,44 62,50 62,54 Z" />
+    <path
+        android:fillColor="#D100FF"
+        android:pathData="M54,62 C48,62 44,68 42,74 C44,68 50,66 54,66 C60,66 64,60 66,54 C64,60 58,62 54,62 Z" />
+    <path
+        android:fillColor="#D100FF"
+        android:pathData="M46,54 C46,48 40,44 34,42 C40,44 42,50 42,54 C42,60 48,64 54,66 C48,64 46,58 46,54 Z" />
+        
+    <!-- Center core dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,48 A6,6 0 1,0 54,60 A6,6 0 1,0 54,48 Z" />
+</vector>
